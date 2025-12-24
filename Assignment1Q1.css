@@ -1,0 +1,72 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+
+.main-cont {
+  background-image: url('assets/images/todo.jpg');
+  background-size: cover;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.title {
+  margin-bottom: 10px;
+}
+
+.subtitle {
+  margin-bottom: 10px;
+  color: #ddd;
+}
+
+.task {
+  margin-bottom: 10px;
+  text-align: left;
+}
+
+.description {
+    text-align: left;
+    font-size:20px;
+  color: #e0e0e0;
+}
+
+.start-btn {
+  background-color: #ff9800;
+  color: white;
+  border: none;
+  padding: 10px 10px;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.start-btn:hover {
+  background-color: #e68900;
+}
+
+.link {
+  display: block;
+  margin-top: 1rem;
+  color: #ccc;
+  font-size: 0.9rem;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.link:hover {
+  color: #fff;
+}

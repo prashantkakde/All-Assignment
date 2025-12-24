@@ -1,0 +1,25 @@
+* {
+  margin: 0;
+  padding: 0; 
+  box-sizing:border-box;
+}
+
+.container {
+  background-image: url(assets/images/code.jpg);
+  background-size: cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.quote-box {
+  border: 4px solid #00ff66;
+  padding: 32px;
+  text-align: center;
+  color: white;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1.4;
+  background-color: rgba(0, 0, 0, 0.3);
+}

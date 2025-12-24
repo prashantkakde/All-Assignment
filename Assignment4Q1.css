@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-cont{
+    width: 100%;
+    height: 100vh;
+   display: flex;
+   flex-direction: column;
+}
+.child1{
+     height: 20%;
+     background-image:url("assets/images/Assignment4Q1.jpg");
+     background-size: cover;
+     padding: 10px;
+}
+.child2{
+    height: 80%;
+    background-color: rgb(52, 52, 85);
+    font-size: 20px;
+    
+    
+}
+@media (min-width:768px){
+     .child1{
+        width: 40%;
+        height: 100%;
+    }
+    .child2{
+        width: 60%;
+        height: 100%;  
+    } 
+   .main-cont{
+        flex-direction: row;   
+   }
+}

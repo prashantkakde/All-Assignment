@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+}
+.main-cont{
+  width: 20%;
+  height: 60vh;
+  display: flex;
+  align-items: flex-end;
+  background-image:url("assets/images/meal.jpg");
+  background-size: cover;
+}
+.card{
+  width:100%;
+  background-color: bisque;
+  text-align: center;   
+}
+

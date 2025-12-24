@@ -1,0 +1,55 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing:border-box;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  color:white;
+}
+.main-cont{
+    width: 100%;
+    height: 100vh;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    justify-content: center;
+    background-image: url(assets/images/Nemo.jpg);
+    background-size: cover;
+
+}
+.card-cont{
+    width: 600px;
+    height: 200px;
+    /* border:1px solid white; */
+    position: relative;
+}
+.card{
+    width: 100%;
+    height: 100%;
+    background-color: #00000081;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position:absolute;
+    opacity: 1;
+    animation-name: anim;
+    animation-duration: 3s;
+}
+h1{
+    font-size: 40px;
+}
+
+
+@keyframes anim{
+  from{
+    top:-800px;
+    opacity: 0;
+  }
+  to{
+    top:0;
+    opacity:1;
+  }
+
+}
+         

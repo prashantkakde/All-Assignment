@@ -1,0 +1,37 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.main-cont{
+    width: 100%;
+    height: 100vh;
+    background-color: black;
+    color: white;
+    padding: 20px;
+    
+}
+
+.card{
+    width: 100%;
+    height: 100vh;
+}
+.card-child{
+     width: 80%;
+     height: 60%;
+     background-color:gray;
+     border-radius: 10px;
+     padding: 20px;
+     margin: 20px;  
+}  
+button{
+    padding: 10px;
+    border-radius: 10px;
+    width: 200px;
+}
+@media(min-width:1024px){
+      .card{
+         display: flex;
+    }
+        
+    }
